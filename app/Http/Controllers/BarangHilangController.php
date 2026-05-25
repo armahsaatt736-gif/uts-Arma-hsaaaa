@@ -63,4 +63,15 @@ class BarangHilangController extends Controller
         return redirect('/barang')
             ->with('success', 'Data berhasil dihapus');
     }
+    public function approve($id)
+{
+    $barang = BarangHilang::findOrFail($id);
+
+    $barang->update([
+        'status' => 'sudah ditemukan'
+    ]);
+
+    return redirect('/barang')
+        ->with('success', 'Barang berhasil ditemukan');
+}
 }

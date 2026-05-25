@@ -51,9 +51,28 @@
 
                 </div>
 
-                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm">
+                <!-- <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm">
                     {{ $b->status }}
-                </span>
+                </span> -->
+                @if($b->status == 'selesai')
+
+             <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">
+                    {{ $b->status }}
+            </span>
+
+        @elseif($b->status == 'Hilang')
+
+            <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm">
+                    {{ $b->status }}
+            </span>
+
+@else
+
+    <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm">
+        {{ $b->status }}
+    </span>
+
+@endif
 
             </div>
 
@@ -78,6 +97,10 @@
                 <a href="/barang/delete/{{ $b->id }}"
                    class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg">
                    Hapus
+                </a>
+                <a href="/barang/approve/{{ $b->id }}"
+                    class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg">
+                    selesai
                 </a>
 
             </div>

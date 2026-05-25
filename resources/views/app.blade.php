@@ -16,12 +16,12 @@
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
 
             <a href="/" class="text-2xl font-bold text-white">
-                Lost & Found
+                Hilang & Temukan
             </a>
 
             <div class="space-x-3">
 
-                <a href="/barang"
+                <a href="/"
                    class="text-white hover:underline">
                    Home
                 </a>
